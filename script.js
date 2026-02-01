@@ -5,8 +5,7 @@ const messages = [
     "Think again 😶",
     "Last chance 🥺",
     "You might regret this 😏",
-    "Okay stop clicking No 😭",
-    "Why are you beign a bitch please baby"
+    "Okay stop clicking No 😭"
 ];
 
 function handleNoClick() {
